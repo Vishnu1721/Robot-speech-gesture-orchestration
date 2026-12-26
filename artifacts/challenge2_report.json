@@ -1,0 +1,62 @@
+{
+  "mode": "mock",
+  "outcome": "completed",
+  "faulted": false,
+  "hardware_enabled": false,
+  "motion_events": [
+    {
+      "name": "wave",
+      "intent_to_playback_ms": 0.03622799977165414,
+      "dispatch_offset_ms": 0.6912450007803272,
+      "result": "completed"
+    },
+    {
+      "name": "explain",
+      "intent_to_playback_ms": 0.024760000087553635,
+      "dispatch_offset_ms": 0.03715499951795209,
+      "result": "completed"
+    },
+    {
+      "name": "thumbs_up",
+      "intent_to_playback_ms": 0.02355699962208746,
+      "dispatch_offset_ms": 0.03290499989816453,
+      "result": "completed"
+    },
+    {
+      "name": "farewell",
+      "intent_to_playback_ms": 0.03246100004616892,
+      "dispatch_offset_ms": 0.046530999497917946,
+      "result": "completed"
+    }
+  ],
+  "software_response_latency_ms_estimate": [],
+  "physical_motion_verified": false,
+  "notes": "Dispatch time is not observed physical motion onset.",
+  "gestures": [
+    {
+      "name": "wave",
+      "intent_to_playback_ms": 0.03622799977165414,
+      "dispatch_offset_ms": 0.6912450007803272,
+      "result": "completed"
+    },
+    {
+      "name": "explain",
+      "intent_to_playback_ms": 0.024760000087553635,
+      "dispatch_offset_ms": 0.03715499951795209,
+      "result": "completed"
+    },
+    {
+      "name": "thumbs_up",
+      "intent_to_playback_ms": 0.02355699962208746,
+      "dispatch_offset_ms": 0.03290499989816453,
+      "result": "completed"
+    },
+    {
+      "name": "farewell",
+      "intent_to_playback_ms": 0.03246100004616892,
+      "dispatch_offset_ms": 0.046530999497917946,
+      "result": "completed"
+    }
+  ],
+  "personaplex_verified": false
+}
